@@ -7,7 +7,7 @@ const VERSION = process.env.APP_VERSION || 'dev';
 
 app.get('/', (req, res) => {
   res.json({
-    message: 'Ship It API is running',
+    message: 'Hey there! This is the Ship It API.',
     hostname: os.hostname(),
     version: VERSION,
   });
