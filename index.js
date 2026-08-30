@@ -14,7 +14,11 @@ app.get('/', (req, res) => {
 });
 
 app.get('/health', (req, res) => {
-  res.status(200).send('ok');
+  res.status(200).json({
+    status: 'ok',
+    hostname: os.hostname(),
+    version: VERSION,
+  });
 });
 
 app.get('/api/info', (req, res) => {
